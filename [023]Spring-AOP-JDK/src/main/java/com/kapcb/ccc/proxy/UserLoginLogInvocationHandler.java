@@ -1,6 +1,5 @@
 package com.kapcb.ccc.proxy;
 
-import com.sun.istack.internal.NotNull;
 import org.apache.commons.lang3.ArrayUtils;
 import java.lang.reflect.InvocationHandler;
 import java.lang.reflect.Method;
@@ -16,7 +15,6 @@ import java.lang.reflect.Method;
  */
 public class UserLoginLogInvocationHandler implements InvocationHandler {
 
-    @NotNull
     private final Object proxyInterface;
 
     public UserLoginLogInvocationHandler(Object proxyInterface) {

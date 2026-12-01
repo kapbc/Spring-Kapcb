@@ -1,8 +1,5 @@
 package com.kapcb.ccc.commons.bean;
 
-import com.sun.deploy.net.HttpUtils;
-import org.springframework.http.HttpStatus;
-
 /**
  * <a>Title: ResultInfo </a>
  * <a>Author: kapcb <a>
