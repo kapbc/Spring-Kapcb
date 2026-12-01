@@ -103,3 +103,5 @@ build/
 
 ### VS Code ###
 .vscode/
+.openidea
+.workbuddy/

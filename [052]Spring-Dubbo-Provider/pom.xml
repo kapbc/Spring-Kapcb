@@ -3,16 +3,21 @@
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.kapcb.ccc</groupId>
+        <artifactId>kapcb-parent</artifactId>
+        <version>1.0-SNAPSHOT</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
 
-    <groupId>com.kapcb.ccc</groupId>
-    <artifactId>[052]Spring-Dubbo-Provider</artifactId>
-    <version>1.0-SNAPSHOT</version>
+
+    <artifactId>052-Spring-Dubbo-Provider</artifactId>
 
 
     <dependencies>
         <dependency>
             <groupId>com.kapcb.ccc</groupId>
-            <artifactId>[051]Spring-Dubbo-Interface</artifactId>
+            <artifactId>051-Spring-Dubbo-Interface</artifactId>
             <version>1.0-SNAPSHOT</version>
         </dependency>
     </dependencies>
