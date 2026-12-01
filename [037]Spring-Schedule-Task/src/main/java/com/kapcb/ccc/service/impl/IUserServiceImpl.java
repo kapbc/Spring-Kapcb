@@ -1,13 +1,11 @@
 package com.kapcb.ccc.service.impl;
 
 import com.kapcb.ccc.domain.TestUser;
-import com.kapcb.ccc.mapper.UserMapper;
 import com.kapcb.ccc.service.IUserService;
 import lombok.extern.slf4j.Slf4j;
 import org.apache.commons.lang3.StringUtils;
 import org.springframework.stereotype.Service;
 
-import javax.annotation.Resource;
 import java.time.LocalDateTime;
 import java.util.Objects;
 

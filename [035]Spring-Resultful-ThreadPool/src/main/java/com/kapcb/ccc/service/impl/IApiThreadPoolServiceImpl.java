@@ -2,7 +2,6 @@ package com.kapcb.ccc.service.impl;
 
 import com.kapcb.ccc.domain.Person;
 import com.kapcb.ccc.service.IApiThreadPoolService;
-import jdk.nashorn.internal.ir.IfNode;
 import org.springframework.stereotype.Service;
 
 import java.time.LocalDateTime;

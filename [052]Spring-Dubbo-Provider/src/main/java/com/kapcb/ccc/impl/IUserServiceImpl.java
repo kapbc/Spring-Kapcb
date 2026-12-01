@@ -3,7 +3,6 @@ package com.kapcb.ccc.impl;
 import com.kapcb.ccc.domain.User;
 import com.kapcb.ccc.service.IUserService;
 
-import java.text.ParseException;
 import java.text.SimpleDateFormat;
 import java.util.Arrays;
 import java.util.List;

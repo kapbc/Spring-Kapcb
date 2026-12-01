@@ -2,7 +2,6 @@ package com.kapcb.ccc.service;
 
 import com.kapcb.ccc.domain.User;
 
-import java.util.List;
 
 /**
  * <a>Title: IUserService </a>

@@ -1,13 +1,6 @@
 package com.kapcb.ccc.commons.config;
 
-import org.springframework.web.context.WebApplicationContext;
-import org.springframework.web.filter.CharacterEncodingFilter;
-import org.springframework.web.servlet.support.AbstractDispatcherServletInitializer;
 
-import javax.servlet.Filter;
-import javax.servlet.ServletContext;
-import javax.servlet.ServletException;
-import java.nio.charset.StandardCharsets;
 
 /**
  * <a>Title: ApplicationInitialzer </a>

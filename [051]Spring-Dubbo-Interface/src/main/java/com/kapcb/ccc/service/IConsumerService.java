@@ -1,6 +1,5 @@
 package com.kapcb.ccc.service;
 
-import java.util.List;
 
 /**
  * <a>Title:IConsumerService</a>

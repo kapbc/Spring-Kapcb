@@ -1,7 +1,6 @@
 package com.kapcb.ccc.mapper;
 
 import com.kapcb.ccc.domain.TestUser;
-import org.springframework.stereotype.Repository;
 
 /**
  * <a>Title: UserMapper </a>

@@ -2,7 +2,6 @@ package com.kapcb.ccc;
 
 import org.springframework.context.support.ClassPathXmlApplicationContext;
 
-import java.io.IOException;
 
 /**
  * <a>Title:ProviderApplication</a>

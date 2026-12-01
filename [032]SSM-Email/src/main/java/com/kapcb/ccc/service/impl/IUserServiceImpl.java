@@ -2,7 +2,6 @@ package com.kapcb.ccc.service.impl;
 
 import com.kapcb.ccc.domain.User;
 import com.kapcb.ccc.service.IUserService;
-import com.sun.jndi.toolkit.ctx.StringHeadTail;
 import org.apache.log4j.Logger;
 import org.springframework.stereotype.Service;
 

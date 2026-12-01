@@ -4,7 +4,6 @@ import com.kapcb.ccc.common.dto.ResultInfo;
 import lombok.Data;
 
 import java.io.Serializable;
-import java.lang.reflect.Member;
 
 /**
  * <a>Title: ResultBean </a>

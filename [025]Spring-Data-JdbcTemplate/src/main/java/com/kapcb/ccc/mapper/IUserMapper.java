@@ -1,7 +1,6 @@
 package com.kapcb.ccc.mapper;
 
 import com.kapcb.ccc.domain.User;
-import org.springframework.stereotype.Repository;
 
 import java.util.List;
 

@@ -4,7 +4,6 @@ import com.kapcb.ccc.commons.constant.Constants;
 import lombok.extern.slf4j.Slf4j;
 import org.apache.commons.lang3.RandomStringUtils;
 import org.apache.shiro.crypto.hash.SimpleHash;
-import org.apache.shiro.util.ByteSource;
 
 /**
  * <a>Title: PasswrodEncryptUtil </a>

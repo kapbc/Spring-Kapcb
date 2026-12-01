@@ -3,7 +3,6 @@ package com.kapcb.ccc.cache.impl;
 import com.kapcb.ccc.cache.ICache;
 
 import java.util.HashMap;
-import java.util.Objects;
 
 /**
  * <a>Title: CacheMap </a>

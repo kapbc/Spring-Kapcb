@@ -1,6 +1,5 @@
 package com.kapcb.ccc.service.impl;
 
-import com.kapcb.ccc.commons.util.DateUtil;
 import com.kapcb.ccc.domain.LoginLog;
 import com.kapcb.ccc.service.ILoginLogService;
 import org.springframework.stereotype.Service;

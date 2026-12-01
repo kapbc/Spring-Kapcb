@@ -1,6 +1,5 @@
 package com.kapcb.ccc.service;
 
-import com.kapcb.ccc.commons.domain.Role;
 
 import java.util.Set;
 
