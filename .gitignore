@@ -105,3 +105,6 @@ build/
 .vscode/
 .openidea
 .workbuddy/
+
+# 本地工具脚本（不入库）
+find-unused-imports.py
