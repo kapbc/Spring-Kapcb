@@ -1,6 +1,6 @@
 package com.kapcb.ccc.service;
 
-import com.kapcb.ccc.domian.User;
+import com.kapcb.ccc.domain.User;
 
 import java.util.List;
 

@@ -11,7 +11,7 @@
     </parent>
 
 
-    <artifactId>012-Spring-IOC-ExternalConfidurationFile</artifactId>
+    <artifactId>012-Spring-IOC-ExternalConfigurationFile</artifactId>
 
 
 

@@ -1,4 +1,4 @@
-import com.kapcb.ccc.domian.AirPlane;
+import com.kapcb.ccc.domain.AirPlane;
 import com.kapcb.ccc.factory.AirPlaneInstanceFactory;
 import com.kapcb.ccc.factory.AirPlaneStaticInstanceFactory;
 import org.junit.Test;

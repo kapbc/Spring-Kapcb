@@ -1,4 +1,4 @@
-package com.kapcb.ccc.domian;
+package com.kapcb.ccc.domain;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;

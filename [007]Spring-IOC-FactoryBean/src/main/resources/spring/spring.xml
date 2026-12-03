@@ -12,7 +12,7 @@
     <!--创建 airPlane 的bean-->
     <!--factory-bean="airPlaneInstanceFactory" 指定当前对象创建使用哪个工厂-->
     <!--factory-method="getAirplane" 指定工厂的方法-->
-    <bean id="airPlaneInstance" class="com.kapcb.ccc.domian.AirPlane" factory-bean="airPlaneInstanceFactory"
+    <bean id="airPlaneInstance" class="com.kapcb.ccc.domain.AirPlane" factory-bean="airPlaneInstanceFactory"
           factory-method="getAirPlane">
         <!--constructor-arg 传参,传入getAirPlane方法所需的参数-->
         <constructor-arg name="planeName" value="Boeing 747"/>

@@ -1,4 +1,4 @@
-import com.kapcb.ccc.domian.User;
+import com.kapcb.ccc.domain.User;
 import com.kapcb.ccc.factory.InstanceFactory;
 import com.kapcb.ccc.factory.PromotionInstanceFactory;
 import com.kapcb.ccc.service.IUserService;

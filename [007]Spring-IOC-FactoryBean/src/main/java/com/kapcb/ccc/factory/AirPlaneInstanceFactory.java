@@ -1,6 +1,6 @@
 package com.kapcb.ccc.factory;
 
-import com.kapcb.ccc.domian.AirPlane;
+import com.kapcb.ccc.domain.AirPlane;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;

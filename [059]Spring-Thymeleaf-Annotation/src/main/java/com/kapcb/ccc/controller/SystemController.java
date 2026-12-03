@@ -1,6 +1,6 @@
 package com.kapcb.ccc.controller;
 
-import com.kapcb.ccc.commons.domian.User;
+import com.kapcb.ccc.commons.domain.User;
 import com.kapcb.ccc.service.IUserService;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;

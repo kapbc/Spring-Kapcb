@@ -1,4 +1,4 @@
-package com.kapcb.ccc.commons.domian;
+package com.kapcb.ccc.commons.domain;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;

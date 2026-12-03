@@ -20,10 +20,10 @@
         <module>[009]Spring-IOC-Singleton</module>
         <module>[010]Spring-IOC-Prototype</module>
         <module>[011]Spring-IOC-Autowired</module>
-        <module>[012]Spring-IOC-ExternalConfidurationFile</module>
+        <module>[012]Spring-IOC-ExternalConfigurationFile</module>
         <module>[013]Spring-IOC-Bean-Annotation</module>
         <module>[014]Spring-IOC-Bean-AutowiredAndQualifier</module>
-        <module>[015]Spring-IOC-Anntation</module>
+        <module>[015]Spring-IOC-Annotation</module>
         <module>[020]Spring-AOP-Principle</module>
         <module>[021]Spring-AOP-Principle-XML</module>
         <module>[023]Spring-AOP-JDK</module>
@@ -50,15 +50,15 @@
         <module>[039]Spring-Shiro</module>
         <module>[039]Spring-Test-Junit5-Simplify</module>
         <module>[040]Spring-Annotation-Configuration</module>
-        <module>[041]Spring-Annotaion-Value</module>
+        <module>[041]Spring-Annotation-Value</module>
         <module>[041]Spring-Annotation-Shiro</module>
-        <module>[042]Spring-Annotaion-Value2</module>
+        <module>[042]Spring-Annotation-Value2</module>
         <module>[042]Spring-Log4j2</module>
         <module>[043]Spring-Shiro-Jwt</module>
         <module>[044]Spring-Validation</module>
         <module>[045]Spring-MVC-HelloWorld</module>
         <module>[046]Spring-Jwt</module>
-        <module>[046]Spring-MVC-HelloWord2</module>
+        <module>[046]Spring-MVC-HelloWorld2</module>
         <module>[047]Spring-MVC-HelloWorld3</module>
         <module>[047]Spring-Shiro-Jwt-Project</module>
         <module>[049]Spring-MVC-Params</module>

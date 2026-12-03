@@ -1,6 +1,6 @@
 package com.kapcb.ccc.service.impl;
 
-import com.kapcb.ccc.domian.User;
+import com.kapcb.ccc.domain.User;
 import com.kapcb.ccc.mapper.UserMapper;
 import com.kapcb.ccc.service.IUserService;
 

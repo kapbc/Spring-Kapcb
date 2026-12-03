@@ -1,6 +1,6 @@
 package com.kapcb.ccc.mapper;
 
-import com.kapcb.ccc.commons.domian.User;
+import com.kapcb.ccc.commons.domain.User;
 import lombok.extern.slf4j.Slf4j;
 
 import java.time.LocalDateTime;

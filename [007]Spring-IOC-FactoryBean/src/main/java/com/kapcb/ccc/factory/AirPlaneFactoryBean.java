@@ -1,6 +1,6 @@
 package com.kapcb.ccc.factory;
 
-import com.kapcb.ccc.domian.AirPlane;
+import com.kapcb.ccc.domain.AirPlane;
 import org.springframework.beans.factory.FactoryBean;
 
 import java.util.UUID;

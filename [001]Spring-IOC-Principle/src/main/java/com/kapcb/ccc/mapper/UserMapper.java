@@ -1,6 +1,6 @@
 package com.kapcb.ccc.mapper;
 
-import com.kapcb.ccc.domian.User;
+import com.kapcb.ccc.domain.User;
 
 import java.time.LocalDateTime;
 import java.util.ArrayList;
