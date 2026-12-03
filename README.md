@@ -53,35 +53,58 @@ Thanks For Jetbrains's All Products Packet Support!
 
 ### # 4、项目简介
 
-|               内容               |               demo名称                |
-| :------------------------------: | :-----------------------------------: |
-|           `Spring AOP`           |          `Spring-Kapcb-AOP`           |
-|        `Spring AOP` 配置         |        `Spring-Kapcb-AOP-XML`         |
-|           `Spring IoC`           |          `Spring-Kapcb-IoC`           |
-|        `Spring IoC Bean`         |        `Spring-Kapcb-IoC-Bean`        |
-|       `Spring整合MyBatis`        |        `Spring-Kapcb-MyBatis`         |
-|     `Spring整合MyBatis配置`      |   `Spring-Kapcb-MyBatis-Configure`    |
-|   `Spring`整合`MyBatis`的`SQL`   |      `Spring-Kapcb-MyBatis-SQL`       |
-| `Spring`整合`MyBatis`的`SQL`参数 |     `Spring-Kapcb-MyBatis-Param`      |
-| `Spring`整合`MyBatis`的动态`SQL` |   `Spring-Kapcb-MyBatis-DynamicSQL`   |
-| `Spring`整合`MyBatis`的级联属性  |    `Spring-Kapcb-MyBatis-Cascade`     |
-|      `SpringMVC HelloWorld`      |     `SpringMVC-Kapcb-HelloWorld`      |
-|         `SpringMVC`注解          |     `SpringMVC-Kapcb-Annotations`     |
-|         `SpringMVC`参数          |       `SpringMVC-Kapcb-Params`        |
-|         `SpringMVC`异常          |      `SpringMVC-Kapcb-Exception`      |
-|         `SpringMVC`上传          |     `SpringMVC-Kapcb-FileUpLoad`      |
-|        `SpringMVC`拦截器         |     `SpringMVC-Kapcb-Interceptor`     |
-|            `SSM`整合             |          `Spring-Kapcb-SSM`           |
-|    `Spring SpringMVC MyBatis`    |   `SpringMVC-Kapcb-Spring-MyBatis`    |
-| `Spring SpringMVC MyBatis Demo`  | `SpringMVC-Kapcb-Spring-MyBatis-Demo` |
-|   `Spring`整合`Quartz`定时任务   |         `Spring-Kapcb-Quartz`         |
-|   `Spring`整合`Dubbo`接口模块    |    `Spring-Kapcb-Dubbo-Interface`     |
-|  `Spring`整合`Dubbo`服务提供者   |     `Spring-Kapcb-Dubbo-Provider`     |
-|  `Spring`整合`Dubbo`服务消费者   |     `Spring-Kapcb-Dubbo-Consumer`     |
-|               ...                |                                       |
-|               ...                |                                       |
+本仓库包含 88 个 Spring / SpringMVC / MyBatis 相关学习模块，每个模块独立可运行（Maven 多模块项目，根 `pom.xml` 聚合构建）。
 
+> 默认凭据：数据库 / 中间件为本地演示默认值（用户名 `root` / `admin`，密码 `123456`），生产环境请替换为安全密码。
 
+#### 模块索引
+
+| 编号 | 模块目录 | 编号 | 模块目录 |
+| :--: | :-- | :--: | :-- |
+| 001 | `Spring-IOC-Principle` | 002 | `Spring-IOC-BeanFactory` |
+| 003 | `Spring-IOC-ApplicationContext` | 004 | `Spring-IOC-Bean-DI` |
+| 005 | `Spring-Log-Log4j` | 006 | `Spring-IOC-Bean-Complex` |
+| 007 | `Spring-IOC-FactoryBean` | 008 | `Spring-IOC-Bean-Lifecycle` |
+| 009 | `Spring-IOC-Singleton` | 010 | `Spring-IOC-Prototype` |
+| 011 | `Spring-IOC-Autowired` | 012 | `Spring-IOC-ExternalConfigurationFile` |
+| 013 | `Spring-IOC-Bean-Annotation` | 014 | `Spring-IOC-Bean-AutowiredAndQualifier` |
+| 015 | `Spring-IOC-Annotation` | 016 | `Spring-Log-Log4j2` |
+| 017 | `Spring-Log-Logback` | 018 | `Spring-Resultful-ThreadPool` |
+| 019 | `Spring-Test-Junit4` | 020 | `Spring-AOP-Principle` |
+| 021 | `Spring-AOP-Principle-XML` | 022 | `Spring-Test-Junit5` |
+| 023 | `Spring-AOP-JDK` | 024 | `Spring-AOP-CGLIB` |
+| 025 | `Spring-Data-JdbcTemplate` | 026 | `Spring-Data-Transaction` |
+| 027 | `Spring-Data-Transaction-XML` | 028 | `Spring-Data-Transaction-Annotation` |
+| 029 | `SSM-Base` | 030 | `SSM-Test` |
+| 031 | `SSM-Demo` | 032 | `SSM-Email` |
+| 033 | `Spring-Test-Junit5-Simplify` | 034 | `Spring-Resultful` |
+| 035 | `Spring-Function-Nullable` | 036 | `Spring-Function-GenericApplicationContext` |
+| 037 | `Spring-Schedule-Task` | 038 | `Spring-Schedule-Quartz` |
+| 039 | `Spring-Shiro` | 040 | `Spring-Annotation-Configuration` |
+| 041 | `Spring-Annotation-Value` | 042 | `Spring-Annotation-Value2` |
+| 043 | `Spring-Shiro-Jwt` | 044 | `Spring-Validation` |
+| 045 | `Spring-MVC-HelloWorld` | 046 | `Spring-MVC-HelloWorld2` |
+| 047 | `Spring-MVC-HelloWorld3` | 048 | `Spring-Annotation-Shiro` |
+| 049 | `Spring-MVC-Params` | 050 | `Spring-Dubbo-Consumer` |
+| 051 | `Spring-Dubbo-Interface` | 052 | `Spring-Dubbo-Provider` |
+| 053 | `Spring-MVC-Interceptor` | 054 | `Spring-MVC-FileUpload` |
+| 055 | `Spring-MVC-Filter` | 056 | `Spring-Redis-Annotation` |
+| 057 | `Spring-Log4j2` | 058 | `Spring-Thymeleaf` |
+| 059 | `Spring-Thymeleaf-Annotation` | 060 | `Spring-Data-MyBatis` |
+| 061 | `Spring-Data-MyBatis-Cascade` | 062 | `Spring-Data-MyBatis-Params` |
+| 063 | `Spring-Data-MyBatis-SQL` | 064 | `Spring-Data-MyBatis-Configure` |
+| 065 | `Spring-Data-MyBatis-DynamicSQL` | 066 | `Spring-Data-MyBatis-CRUD` |
+| 067 | `Spring-Data-MyBatis-Base` | 068 | `Spring-Data-MyBatis-Update` |
+| 069 | `Spring-Jwt` | 070 | `Spring-SpringMVC-MyBatis` |
+| 071 | `Spring-Shiro-Jwt-Project` | 072 | `SpringMVC-Shiro-Jwt` |
+| 073 | `Spring-MVC-Params` | 074 | `Spring-MVC-Annotation` |
+| 075 | `Spring-MVC-Exception` | 076 | `Spring-RateLimiter` |
+| 077 | `Spring-Logback` | 078 | `Spring-Redis` |
+| 079 | `Spring-AMQP-RabbitMQ-Producer` | 080 | `Spring-AMQP-RabbitMQ-Consumer` |
+| 081 | `Spring-AMQP-RabbitMQ-Producter-XML` | 088 | `Spring-All-Annotation` |
+|  89 | `Spring-Web-Thymeleaf` | 095 | `Spring-Empty-Demo2` |
+| 096 | `Spring-Empty-Demo1` | 097 | `Spring-Empty-Demo` |
+| 098 | `Spring-Web-Thymeleaf` | 099 | `Spring-Utils` |
 
 ### # 5、后期计划
 流光容易把人抛,红了樱桃,绿了芭蕉!
